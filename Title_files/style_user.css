@@ -1,0 +1,25 @@
+
+
+.theme_color {
+	color:  #349933 !important;
+	opacity: 1 !important;
+}
+
+a.go_top {
+	 background: #349933 !important;
+	 color: white !important;
+}
+
+/*.fa.add_comment {
+	color:  #349933 !important;
+}*/
+
+
+.btn-info.theme_color {
+	background: #349933 !important;
+	border-color:  #349933 !important;
+}
+
+.list-content li:before {
+	color: #349933 !important;
+}

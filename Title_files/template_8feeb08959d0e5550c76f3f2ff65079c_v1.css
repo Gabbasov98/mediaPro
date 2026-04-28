@@ -1,0 +1,594 @@
+
+
+/* Start:/bitrix/templates/mediapro_main/components/bitrix/menu/top_mobile/style.css?1775631740255*/
+.menu_about a{
+    color: black;
+}
+
+.root-item-selected {
+    opacity: .4
+}
+.menu_mobile li{
+border: 1px #ddd solid;
+padding: 7px 12px;
+border-radius: 10px
+}
+
+.menu_mobile a{
+color: black;
+}
+
+.menu_mobile  li.active{
+background: #ddd;
+}
+/* End */
+
+
+/* Start:/bitrix/templates/mediapro_main/components/bitrix/menu/top/style.css?1775631740255*/
+.menu_about a{
+    color: black;
+}
+
+.root-item-selected {
+    opacity: .4
+}
+.menu_mobile li{
+border: 1px #ddd solid;
+padding: 7px 12px;
+border-radius: 10px
+}
+
+.menu_mobile a{
+color: black;
+}
+
+.menu_mobile  li.active{
+background: #ddd;
+}
+/* End */
+
+
+/* Start:/bitrix/templates/mediapro_main/components/bitrix/system.pagenavigation/.default/style.css?17756317401171*/
+div.modern-page-navigation { 
+	padding: 22px 0;
+	font-size: 12px;
+}
+
+div.modern-page-navigation a, 
+span.modern-page-current, 
+span.modern-page-dots
+{
+	border-left-width: 1px;
+	/*border-left-style: solid;*/
+	text-decoration: none;
+	padding: 5px 8px;
+	color: #5B5B5B;
+}
+div.modern-page-navigation a.modern-page-previous { 
+	border-right-width: 1px; 
+	/*border-right-style: solid; */
+	border-left: none; }
+div.modern-page-navigation a.modern-page-first, 
+div.modern-page-navigation span.modern-page-first { 
+	border-left: none; 
+	padding-left: 0.5em; }
+
+span.modern-page-current { 
+	/*font-weight: bold;*/
+    background: #BEBEBE;
+    border-color: #BEBEBE;
+    padding: 3px 8px;
+    border-radius: 3px;
+    color: white;
+
+}
+
+.pagination {
+
+    margin-top: 15px !important;
+    margin-right: 5px !important;
+
+}
+
+.pagination>li>a {
+color: black !important;
+color: #5B5B5B !important;
+}
+
+
+.pagination>li.active>a {
+color: #9B9B9B !important;
+}
+
+
+.pagination>li>a:hover, .pagination>li>span:hover, .pagination>li>a:focus, .pagination>li>span:focus {
+    z-index: 3;
+    background: none !important;
+    border-color: transparent;
+}
+
+/*i.fa {font-size: 14px; margin-top; 3px}*/
+/* End */
+
+
+/* Start:/bitrix/templates/mediapro_main/components/bitrix/catalog.section/vagno_right/style.css?1775631740218*/
+.content_blocks.right>div>div, .content_blocks.right>div>a>div {
+    min-height: auto;
+}
+
+.content_blocks.right>div.block_long h3 {
+    font-size: 20px;
+}
+
+.content_blocks.right .text {
+    font-size: 13px;
+}
+/* End */
+
+
+/* Start:/bitrix/templates/mediapro_main/components/bitrix/menu/content_top_mobile/style.css?17756317401842*/
+.main_menu a {
+    color: black;
+}
+
+.main_menu li.active a {
+    opacity: .5;
+}
+
+
+/*							megamenu: ;						*/
+
+.yamm .nav,
+.yamm .collapse,
+.yamm .dropup,
+.yamm .dropdown {
+    position: static;
+}
+
+.yamm .container {
+    position: relative;
+}
+
+.yamm .dropdown-menu {
+    left: auto;
+}
+
+.yamm .yamm-content {
+    padding: 20px 30px;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu {
+    left: 0;
+    right: 0;
+    top: 60px;
+    border: none;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+    border-top: 1px solid #EEE;
+    padding: 20px 20px 0 20px;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu li {
+    float: left;
+    width: 25%;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu img {
+    height: 100px;
+    width: auto;
+    float: left;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu td.img {
+    width: 60px;
+    height: 60px;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu table {
+    margin-bottom: 20px;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu td {
+    text-transform: uppercase;
+    font-family: "bold";
+    font-size: 12px;
+}
+
+.main_menu_gorizontal .more_razdel .dropdown-menu {
+    top: 40px !important;
+}
+
+ul.dropdown-menu li{
+    display: block !important;
+    font-size: 11px;
+    margin: 10px;
+    /*text-transform: uppercase; */
+    /*font-size: 12px; */
+    /*font-family: "bold";*/
+}
+
+.main_menu_gorizontal .dropdown-menu li a:hover {
+    background: #EEE
+}
+
+.main_menu_gorizontal .dropdown-menu li.active a {
+    background: none;
+    color: #AAA !important;
+}
+
+.main_menu_gorizontal>div>ul>li:hover,
+.main_menu_gorizontal>div>div>ul>li:hover {
+    background: none !important;
+    box-shadow: none !important;
+}
+
+
+.dropdown:hover > .dropdown-menu {
+ display: block; 
+} 
+
+.dropdown-toggle::after {
+    display: none !important;
+}
+
+/*li.dropdown {
+   height: 20px;
+}*/
+
+ul.dropdown-menu {
+    margin-top: -2px;
+}
+
+/* End */
+
+
+/* Start:/bitrix/templates/mediapro_main/components/bitrix/menu/content_top/style.css?17756317401950*/
+.main_menu a {
+    color: black;
+}
+
+.main_menu li.active a {
+    opacity: .5;
+}
+
+
+/*							megamenu: ;						*/
+
+.yamm .nav,
+.yamm .collapse,
+.yamm .dropup,
+.yamm .dropdown {
+    position: static;
+}
+
+.yamm .container {
+    position: relative;
+}
+
+.yamm .dropdown-menu {
+    left: auto;
+}
+
+.yamm .yamm-content {
+    padding: 20px 30px;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu {
+    left: 0;
+    right: 0;
+    top: 60px;
+    border: none;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+    border-top: 1px solid #EEE;
+    padding: 20px 20px 0 20px;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu li {
+    float: left;
+    width: 25%;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu img {
+    height: 100px;
+    width: auto;
+    float: left;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu td.img {
+    width: 60px;
+    height: 60px;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu table {
+    margin-bottom: 20px;
+}
+
+.yamm .dropdown.yamm-fw .dropdown-menu td {
+    text-transform: uppercase;
+    font-family: "bold";
+    font-size: 12px;
+}
+
+.main_menu_gorizontal .more_razdel .dropdown-menu {
+    top: 40px !important;
+}
+
+ul.dropdown-menu li{
+    display: block !important;
+    font-size: 11px;
+    margin: 10px;
+    /*text-transform: uppercase; */
+    /*font-size: 12px; */
+    /*font-family: "bold";*/
+}
+
+.main_menu_gorizontal .dropdown-menu li a:hover {
+    background: #EEE
+}
+
+.main_menu_gorizontal .dropdown-menu li.active a {
+    background: none;
+    color: #AAA !important;
+}
+
+.main_menu_gorizontal>div>ul>li:hover,
+.main_menu_gorizontal>div>div>ul>li:hover {
+    background: none !important;
+    box-shadow: none !important;
+}
+
+
+.dropdown:hover > .dropdown-menu {
+ display: block; 
+} 
+
+.dropdown-toggle::after {
+    display: none !important;
+}
+
+li.dropdown {
+    height: 20px;
+}
+
+ul.dropdown-menu {
+    margin-top: -2px;
+}
+
+/* End */
+
+
+/* Start:/bitrix/templates/mediapro_main/components/bitrix/catalog.section/top_vagno_index/style.css?17756317401569*/
+.index_slider a{
+color: #777 !important;
+background: white;
+}
+
+.index_slider h2 {
+	font-size: 24px;
+	font-weight: bold;
+	color: #333;
+	margin: 0;
+	margin-top: 20px;
+	margin-bottom: 5px;
+	height: 35px;
+	overflow: hidden;
+	/*width: 70%;*/
+/*	white-space: nowrap;
+    overflow: hidden;  
+    text-overflow: ellipsis; */
+    /*border: 1px #ccc solid;*/
+}
+
+.opisanie_slider {
+	height: 61px;
+	overflow: hidden;
+	width: 80%;	
+	    /*border: 1px #ccc solid;*/
+}
+
+@media (max-width: 1024px) {
+.index_slider h2 {
+	height: auto;
+	overflow: hidden;
+	width: 100%;
+	font-size: 20px;
+	font-weight: 400;
+	/*text-align: center;*/
+	margin-top: 7px;
+/*	white-space: nowrap;
+    overflow: hidden;  
+    text-overflow: ellipsis; */
+    /*border: 1px #ccc solid;*/
+}
+
+.opisanie {
+	height: auto;
+	overflow: hidden;	
+	    /*border: 1px #ccc solid;*/
+}
+
+
+
+
+}    
+
+.more_text_slider {
+	max-height: 0px;
+	overflow: hidden;
+	opacity: 0;
+    transform: translateY(100%);
+    transition: .5s;
+}
+
+.slider_top>div:hover .more_text_slider {
+	max-height: 150px;
+	opacity: 1;
+	/*display: block;*/
+	transform: translateY(0);
+}
+
+.more_text_slider_small {
+	max-height: 0px;
+	overflow: hidden;
+	opacity: 0;
+    transform: translateY(100%);
+    transition: .5s;
+}
+
+.slider_top>div>div:hover .more_text_slider_small {
+	max-height: 150px;
+	opacity: 1;
+	/*display: block;*/
+	transform: translateY(0);
+}
+
+.slider_top_mobile .slick-slide>a>div {
+	min-height: 375px;
+} 
+
+.slider_top .slick-dotted.slick-slider {
+	margin: 0;
+}
+/* End */
+
+
+/* Start:/bitrix/templates/mediapro_main/components/bitrix/catalog.section/news_index/style.css?1775631740503*/
+.news_blocks .slick-next:before, .news_blocks .slick-prev:before {
+	font-size: 30px !important;
+}
+
+.news_blocks .slick-next, .news_blocks .slick-prev {
+	top: 0 !important;
+	opacity: .5
+}
+
+.news_blocks .slick-next {
+	right: -20px;
+}
+
+.news_blocks .slick-prev {
+	left: -60px;
+}
+
+.news_blocks .slick-dots-white{
+	display: none !important;
+}
+
+section.news_blocks {
+	margin-top: 30px !important;
+}
+
+@media (max-width: 768px) {
+.slick-next.slick-arrow{ display: none !important; }
+}
+/* End */
+
+
+/* Start:/bitrix/templates/mediapro_main/styles.css?17756317402150*/
+
+	ul.list-content {
+		list-style-type: none;
+		margin-left: 0;
+		padding-left: 0;
+	}
+	.list-content li {
+/* handle multiline */
+    overflow: visible;
+    padding-left: 25px;
+    position: relative;
+    margin-bottom: 7px;
+}
+
+.list-content li:before {
+/* your own marker in content */
+font-family: "FontAwesome";
+    content: "\f00c";
+   left: 0;
+   top: 3px;
+   position: absolute;
+}
+
+h2.line, h3.line, h4.line, h5.line, h5.line {
+ border-bottom: 1px #ddd solid;
+ margin-bottom: 20px;
+  padding-bottom: 5px; 
+   }
+
+.list_content { list-style: none; margin: 15px 0; }
+.list_content li:before {
+    font-family: "FontAwesome";
+    content:"\f105";
+    padding: 2px 7px 0 0;
+}
+
+blockquote {
+  padding: 10px 20px;
+  margin: 20px 0 20px 5%;
+  font-size: 22px;
+  border-left: 5px solid #ccc; 
+}
+img.content_img_responsive {}
+
+
+
+.list_content li { line-height: 16pt; margin-bottom: 8px;}
+
+.content_vagno, .content_info , .content_contact {
+	padding: 20px 20px 20px 70px;
+	position: relative;
+/*	border-top: #E9E1E1 2px solid;
+	border-bottom: #E9E1E1 2px solid;*/
+	margin: 15px 0 15px 0;
+    border-radius: 3px;
+    /*font-family: "normal";*/
+}
+
+	.content_vagno:before, .content_info:before, .content_contact:before {
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    /*color: #F17878;*/
+    color: white;
+    font-family: "FontAwesome";
+    font-size: 43px;
+    line-height: 43px;
+    /*text-shadow: 0 0 4px rgba(0,0,0, 0.08);*/
+}
+
+	.content_vagno:before {content:"\f06a"; color: #E9B8B8; }
+	.content_info:before {content:"\f05a"; color: #D5D9E6;}
+	.content_contact:before {content:"\f2bd"; 
+	color:#CCDCC6; 
+	font-size: 38px; 
+	 line-height: 38px; }
+
+	/*.content_vagno{background: #E9B8B8;}*/
+	/*.content_info{background: #D5D9E6;}*/
+	/*.content_contact{background: #DEE8D8; }*/
+
+	.content_img_responsive, .content_img_left, .content_img_right { 
+		padding: 3px;
+	 border: 1px #E2E2E2 solid; }
+
+	.content_img_left, .content_img_right { display: inline-block; }
+	.content_img_left { float: left; margin: 0 15px 5px 0; }
+	.content_img_right { float: right; margin: 0 0 5px 15px; }
+
+
+	.content_img_responsive img{
+		width: 100%;
+		height: auto;
+	}
+
+
+/* End */
+/* /bitrix/templates/mediapro_main/components/bitrix/menu/top_mobile/style.css?1775631740255 */
+/* /bitrix/templates/mediapro_main/components/bitrix/menu/top/style.css?1775631740255 */
+/* /bitrix/templates/mediapro_main/components/bitrix/system.pagenavigation/.default/style.css?17756317401171 */
+/* /bitrix/templates/mediapro_main/components/bitrix/catalog.section/vagno_right/style.css?1775631740218 */
+/* /bitrix/templates/mediapro_main/components/bitrix/menu/content_top_mobile/style.css?17756317401842 */
+/* /bitrix/templates/mediapro_main/components/bitrix/menu/content_top/style.css?17756317401950 */
+/* /bitrix/templates/mediapro_main/components/bitrix/catalog.section/top_vagno_index/style.css?17756317401569 */
+/* /bitrix/templates/mediapro_main/components/bitrix/catalog.section/news_index/style.css?1775631740503 */
+/* /bitrix/templates/mediapro_main/styles.css?17756317402150 */

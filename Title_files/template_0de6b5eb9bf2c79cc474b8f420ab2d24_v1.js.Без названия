@@ -1,0 +1,22 @@
+
+; /* Start:"a:4:{s:4:"full";s:93:"/bitrix/templates/mediapro_main/components/bitrix/menu/top_mobile/script.min.js?1775631740409";s:6:"source";s:75:"/bitrix/templates/mediapro_main/components/bitrix/menu/top_mobile/script.js";s:3:"min";s:79:"/bitrix/templates/mediapro_main/components/bitrix/menu/top_mobile/script.min.js";s:3:"map";s:79:"/bitrix/templates/mediapro_main/components/bitrix/menu/top_mobile/script.map.js";}"*/
+var jsvhover=function(){var e=document.getElementById("vertical-multilevel-menu");if(!e)return;var t=e.getElementsByTagName("li");for(var n=0;n<t.length;n++){t[n].onmouseover=function(){this.className+=" jsvhover"};t[n].onmouseout=function(){this.className=this.className.replace(new RegExp(" jsvhover\\b"),"")}}};if(window.attachEvent)window.attachEvent("onload",jsvhover);
+/* End */
+;
+; /* Start:"a:4:{s:4:"full";s:86:"/bitrix/templates/mediapro_main/components/bitrix/menu/top/script.min.js?1775631740409";s:6:"source";s:68:"/bitrix/templates/mediapro_main/components/bitrix/menu/top/script.js";s:3:"min";s:72:"/bitrix/templates/mediapro_main/components/bitrix/menu/top/script.min.js";s:3:"map";s:72:"/bitrix/templates/mediapro_main/components/bitrix/menu/top/script.map.js";}"*/
+var jsvhover=function(){var e=document.getElementById("vertical-multilevel-menu");if(!e)return;var t=e.getElementsByTagName("li");for(var n=0;n<t.length;n++){t[n].onmouseover=function(){this.className+=" jsvhover"};t[n].onmouseout=function(){this.className=this.className.replace(new RegExp(" jsvhover\\b"),"")}}};if(window.attachEvent)window.attachEvent("onload",jsvhover);
+/* End */
+;
+; /* Start:"a:4:{s:4:"full";s:101:"/bitrix/templates/mediapro_main/components/bitrix/menu/content_top_mobile/script.min.js?1775631740409";s:6:"source";s:83:"/bitrix/templates/mediapro_main/components/bitrix/menu/content_top_mobile/script.js";s:3:"min";s:87:"/bitrix/templates/mediapro_main/components/bitrix/menu/content_top_mobile/script.min.js";s:3:"map";s:87:"/bitrix/templates/mediapro_main/components/bitrix/menu/content_top_mobile/script.map.js";}"*/
+var jsvhover=function(){var e=document.getElementById("vertical-multilevel-menu");if(!e)return;var t=e.getElementsByTagName("li");for(var n=0;n<t.length;n++){t[n].onmouseover=function(){this.className+=" jsvhover"};t[n].onmouseout=function(){this.className=this.className.replace(new RegExp(" jsvhover\\b"),"")}}};if(window.attachEvent)window.attachEvent("onload",jsvhover);
+/* End */
+;
+; /* Start:"a:4:{s:4:"full";s:94:"/bitrix/templates/mediapro_main/components/bitrix/menu/content_top/script.min.js?1775631740409";s:6:"source";s:76:"/bitrix/templates/mediapro_main/components/bitrix/menu/content_top/script.js";s:3:"min";s:80:"/bitrix/templates/mediapro_main/components/bitrix/menu/content_top/script.min.js";s:3:"map";s:80:"/bitrix/templates/mediapro_main/components/bitrix/menu/content_top/script.map.js";}"*/
+var jsvhover=function(){var e=document.getElementById("vertical-multilevel-menu");if(!e)return;var t=e.getElementsByTagName("li");for(var n=0;n<t.length;n++){t[n].onmouseover=function(){this.className+=" jsvhover"};t[n].onmouseout=function(){this.className=this.className.replace(new RegExp(" jsvhover\\b"),"")}}};if(window.attachEvent)window.attachEvent("onload",jsvhover);
+/* End */
+;; /* /bitrix/templates/mediapro_main/components/bitrix/menu/top_mobile/script.min.js?1775631740409*/
+; /* /bitrix/templates/mediapro_main/components/bitrix/menu/top/script.min.js?1775631740409*/
+; /* /bitrix/templates/mediapro_main/components/bitrix/menu/content_top_mobile/script.min.js?1775631740409*/
+; /* /bitrix/templates/mediapro_main/components/bitrix/menu/content_top/script.min.js?1775631740409*/
+
+//# sourceMappingURL=template_0de6b5eb9bf2c79cc474b8f420ab2d24.map.js

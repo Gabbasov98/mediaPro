@@ -1,0 +1,378 @@
+@charset 'UTF-8';
+/* Slider */
+
+.index_populyarnie_tovari .tab-content > .tab-pane,
+.index_populyarnie_tovari .pill-content > .pill-pane {
+display: block;
+height: 0;
+margin-bottom: 0;
+overflow: hidden;
+}
+
+.index_populyarnie_tovari .tab-content > .active,
+.index_populyarnie_tovari .pill-content > .active {
+height: auto;
+overflow: visible;
+}
+
+.index_populyarnie_tovari .tab-content.slider-dotted {
+padding-bottom: 30px;
+}
+
+.index_populyarnie_tovari .tab-content.slider-dotted .slick-dotted.slick-slider {
+margin-bottom: 0;
+}
+
+
+/*#tab_new { display: none; }*/
+
+.slick-prev,
+.slick-next,
+.slick-prev-white,
+.slick-next-white
+{
+    position: absolute;
+    /*bottom: 92px;*/
+    display: block;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    cursor: pointer;
+    color: transparent;
+    border: none;
+    outline: none;
+    z-index: 3;
+    background: none !important;
+
+}
+
+.slick-prev:hover:before,
+.slick-prev:focus:before,
+.slick-next:hover:before,
+.slick-next:focus:before
+{
+    opacity: 1;
+}
+.slick-prev.slick-disabled,
+.slick-next.slick-disabled,
+.slick-prev-white.slick-disabled,
+.slick-next-white.slick-disabled
+{
+    opacity: .50;
+}
+.slick-prev
+{
+    top:  -79px;;
+    right: 112px;
+    /*background: url(pict/prev_black.png) no-repeat left center;*/
+}
+
+.slick-prev:before
+{
+    font-family: 'FontAwesome';
+    content:"\f104";
+    color: black;
+    font-size: 24px;
+        display: block;
+    position: absolute;
+    right: 0;
+
+}
+
+.slick-next
+{
+    top: -79px;
+    right: 14px;
+
+}
+
+.slick-next:before
+{
+    font-family: 'FontAwesome';
+    content:"\f105";
+    color: black;
+    font-size: 24px;
+    display: block;
+    position: absolute;
+    right: 0;   
+
+}    
+section.prod_all .slick-prev, section.prod_all .slick-next {
+    top: 40%;
+}
+
+@media (max-width: 750px) {
+
+/*section.prod_all .slick-prev, section.prod_all .slick-next
+{ display: none !important; }
+*/
+}    
+
+
+
+.slick-prev-white
+{
+    /*left: -75px;*/
+    /*background: url(pict/slider_left_black.png) no-repeat left center !important;*/
+}
+
+.slick-next-white
+{
+    /*right: -75px;*/
+    /*background: url(pict/slider_right_black.png) no-repeat left center;*/
+}
+
+
+
+
+/* Dots */
+.slick-dotted.slick-slider
+{
+    margin-bottom: 30px;
+}
+
+.slick-dots
+{
+    position: absolute;
+    bottom: -25px;
+
+    display: block;
+
+    width: 100%;
+    padding: 0;
+    margin: 0;
+
+    list-style: none;
+
+    text-align: center;
+}
+.slick-dots li
+{
+    position: relative;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin: 0 5px;
+    padding: 0;
+    cursor: pointer;
+}
+.slick-dots li button
+{
+    font-size: 0;
+    line-height: 0;
+
+    display: block;
+
+    width: 20px;
+    height: 20px;
+    padding: 5px;
+
+    cursor: pointer;
+
+    color: transparent;
+    border: 0;
+    outline: none;
+    background: transparent;
+}
+.slick-dots li button:hover,
+.slick-dots li button:focus
+{
+    outline: none;
+}
+.slick-dots li button:hover:before,
+.slick-dots li button:focus:before
+{
+    opacity: 1;
+}
+.slick-dots li button:before
+{
+    font-family: 'FontAwesome';
+    font-size: 8px;
+    line-height: 20px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 20px;
+    height: 20px;
+
+     content:"\f111";
+    text-align: center;
+
+    opacity: .5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.slick-dots li.slick-active button:before
+{
+    opacity: .75;
+    -webkit-text-stroke-width: 5px;
+    font-size: 17px;
+}
+
+
+/* Dots (white) */
+
+.slick-dots-white {
+    position: absolute;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    top: -68px;
+    right: 96px;
+    color: #999;
+}
+.slick-dots-white li
+{
+    position: absolute;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin: 0 5px;
+    padding: 0;
+    background: white !important;
+}
+.slick-dots-white li[aria-hidden="true"] {
+    display: none;
+}
+
+.slick-dots-white li button
+{
+    font-size: 16px;
+    display: block;
+    width: 20px;
+    height: 20px;
+    padding: 5px;
+    cursor: pointer;
+    border: 0;
+    background: white;
+}
+.slick-dots-white li button:hover,
+.slick-dots-white li button:focus
+{
+    outline: none;
+}
+.slick-dots-white li button:hover:before,
+.slick-dots-white li button:focus:before
+{
+    opacity: 1;
+}
+.slick-dots-white li button:before
+{
+    font-size: 8px;
+    line-height: 20px;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    opacity: .6;
+}
+.slick-dots-white li.slick-active button:before
+{
+    opacity: .75;
+    color: yellow;
+    -webkit-text-stroke-width: 10px;
+    -webkit-text-stroke-color: rgba(255,216,0, 0.5);
+    font-size: 12px;
+}
+/*----------------------------------------------------------*/
+/*---------------------  Большой слайдер  ------------------*/
+/*----------------------------------------------------------*/
+
+
+.slider .slick-dots-white {
+
+    bottom: -25px !important;
+    right: 96px;
+    color: #999;
+}
+
+
+.slider-slick-prev,
+.slider-slick-next,
+.slider-slick-prev-white,
+.slider-slick-next-white
+{
+    position: absolute;
+    bottom: 92px;
+    display: block;
+    width: 62px;
+    height: 40px;
+    padding: 0;
+    cursor: pointer;
+    color: transparent;
+    border: none;
+    outline: none;
+    z-index: 3;
+    background: none !important;
+
+}
+
+.slider-slick-prev:hover:before,
+.slider-slick-prev:focus:before,
+.slider-slick-next:hover:before,
+.slider-slick-next:focus:before
+{
+    opacity: 1;
+}
+.slider-slick-prev.slick-disabled,
+.slider-slick-next.slick-disabled,
+.slider-slick-prev-white.slick-disabled,
+.slider-slick-next-white.slick-disabled
+{
+    opacity: .50;
+}
+.slider-slick-prev
+{
+    bottom: 69px;
+    right: 60px;
+    background: white;
+    /*background: url(pict/prev_black.png) no-repeat left center;*/
+}
+
+.slider-slick-prev:before
+{
+    font-family: 'FontAwesome';
+     content:"\f104";
+    color: black;
+    font-size: 24px;
+}
+
+.slider-slick-next
+{
+    bottom: 69px;
+    right: -23px;
+    background: white;
+}
+
+.slider-slick-next:before
+{
+    font-family: 'FontAwesome';
+    content:"\f105";
+    color: black;
+    font-size: 24px;
+} 
+
+
+
+
+.index_slider.slider .slick-dots-white li{
+bottom: 110px !important;
+    right: -30px;
+    /*right: 96px;*/
+    color: #999;
+}
+
+.kol_all_slider{
+    position: absolute;
+    bottom: 104px !important;
+    right: 55px;
+    color: #999;
+}
+
+
+
+/*----------------------------------------------------------*/
+/*---------------------  .Большой слайдер  -----------------*/
+/*----------------------------------------------------------*/
