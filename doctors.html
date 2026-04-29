@@ -791,20 +791,48 @@
         </div>
         <h1 class=" page-header">Специалисты</h1>
         <div class="doc-filter">
-            <select class="form-select">
-                <option selected disabled hidden>Специализация</option>
-                <option value="1">Все</option>
-                <option value="2">Специализация 1</option>
-                <option value="3">Специализация 2</option>
-                <option value="4">Специализация 3</option>
-            </select>
-            <select class="form-select">
-                <option selected disabled hidden>Город</option>
-                <option value="1">Все</option>
-                <option value="2">г. Москва</option>
-                <option value="3">г. Санкт-Петербург</option>
-                <option value="4">г. Подольск</option>
-            </select>
+            <div class="filter-item filter-select">
+                <input class="filter-select__current" type="text" placeholder="Специализация">
+                <div class="filter-select__dropdown">
+                    <div class="filter-select__options">
+                        <div class="filter-select__option">
+                            <input data-value="Все" type="radio" name="prof">
+                            <label>Все</label>
+                        </div>
+                        <div class="filter-select__option">
+                            <input data-value="Специализация 1" type="radio" name="prof">
+                            <label>Специализация 1</label>
+                        </div>
+                        <div class="filter-select__option">
+                            <input data-value="Специализация 2" type="radio" name="prof">
+                            <label>Специализация 2</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="filter-item filter-select">
+                <input class="filter-select__current" type="text" placeholder="Город">
+                <div class="filter-select__dropdown">
+                    <div class="filter-select__options">
+                        <div class="filter-select__option">
+                            <input data-value="Все" type="radio" name="city">
+                            <label>Все</label>
+                        </div>
+                        <div class="filter-select__option">
+                            <input data-value="г. Москва" type="radio" name="city">
+                            <label>г. Москва</label>
+                        </div>
+                        <div class="filter-select__option">
+                            <input data-value="г. Санкт-Петербург" type="radio" name="city">
+                            <label>г. Санкт-Петербург</label>
+                        </div>
+                        <div class="filter-select__option">
+                            <input data-value="г. Подольск" type="radio" name="city">
+                            <label>г. Подольск</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
         <div class="doc-page">
             <div class="doctors__grid row no-gutters">
@@ -1143,7 +1171,7 @@
 
             });
         </script>
-
+        <script src="js/main.min.js"></script>
 
     </div>
     <div id="legacy-cookie-wrap" class="legacy-cookie" style="z-index: 9999;">
